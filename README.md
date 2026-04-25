@@ -3,6 +3,12 @@
 
 A lightweight command-line task management application built with Python. This project allows users to create, update, organize, and track tasks directly from the terminal while storing data locally in a JSON file.
 
+## Project Reference
+
+This project was built as part of the roadmap.sh backend project collection:
+
+https://roadmap.sh/projects/task-tracker
+
 ## Features
 
 * Add new tasks
